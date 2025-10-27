@@ -2,9 +2,9 @@
 
 
 1. Videos Submission
-   - Video 1 created by jz, to win based on number of comments: https://www.linkedin.com/posts/callmejz_genai-activity-7384955113104392192-8riW?utm_source=share&utm_medium=member_desktop&rcm=ACoAABF2gn4B2fqfTwhyzISygPZfIM07_u0R28w
-   - Video 2 Ben Enmin asked me to add: https://www.linkedin.com/posts/callmejz_long-video-or-selfie-that-you-want-to-build-activity-7388660853337923584-bgJ_?utm_source=share&utm_medium=member_desktop&rcm=ACoAABF2gn4B2fqfTwhyzISygPZfIM07_u0R28w
-   - Video 3 I recorded a video of my feedback in a screenshare anyone can view here:
+- Video 1 created by jz, to win based on number of comments: https://www.linkedin.com/posts/callmejz_genai-activity-7384955113104392192-8riW?utm_source=share&utm_medium=member_desktop&rcm=ACoAABF2gn4B2fqfTwhyzISygPZfIM07_u0R28w
+- Video 2 Ben Enmin asked me to add: https://www.linkedin.com/posts/callmejz_long-video-or-selfie-that-you-want-to-build-activity-7388660853337923584-bgJ_?utm_source=share&utm_medium=member_desktop&rcm=ACoAABF2gn4B2fqfTwhyzISygPZfIM07_u0R28w
+- Video 3 I recorded a video of my feedback in a screenshare anyone can view here:
 https://1drv.ms/v/c/3743eb5acc908ae4/EfFNMWiKW0VNh-NDRNpXQIcBsg14zxn6nJ74REPU8QKh_Q?e=A7z9hb
 
   Discord message to Shawn: https://discord.com/channels/@me/1429119709042704425/1429119715737075913
@@ -12,22 +12,22 @@ Hi Shawn, thank you for giving my post a “like” on LinkedIn.
 To follow the format, I’ll add a video about how to make the video I did using your editing agent. And the readme. Is there anything else or edits you recommend?
 Chatted with Enmin/Ben at office hours about this format. Just want you to verify in case you meant something else.
 
-3. Project Overview (what you built, why it matters)
+2. Project Overview (what you built, why it matters)
   Stanford Entrepreneurs, JZ Video Editor: 1-minute sports highlight
   Why you built it: Drive traffic to 60-minute event recording
   What it matters: Sportcaster quick takes build the right vibe and summarizes long event
 
-4. Team Introduction (who you are, location, roles, fun fact optional)
+3. Team Introduction (who you are, location, roles, fun fact optional)
   JZ. Video AI product manager
   USA remote eastern time zone
 
-5. Key Features & Tech Stack
+4. Key Features & Tech Stack
   Memories.ai Video Editor
 
-6. Sponsor Tools Used (and how they were integrated)
+5. Sponsor Tools Used (and how they were integrated)
   No sponsers, no code, since the video submission at the top only uses your User Interface
 
-7. Challenges & Learnings
+6. Challenges & Learnings
   Future Improvements / Next Steps
   Hi Shawn & Yadi,
 
