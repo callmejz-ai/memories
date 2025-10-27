@@ -29,7 +29,7 @@ Chatted with Enmin/Ben at office hours about this format. Just want you to verif
 
 6. Challenges & Learnings
   Future Improvements / Next Steps
-  Hi Shawn & Yadi,
+- Hi Shawn & Yadi,
 
 Nice meeting Ben at the office hours Saturday. We helped a hackathon team with their problems of identifying employees in video, and insufficient data for detection. Feedback on Memories.ai video editing:
 I recorded a video of my feedback in a screenshare anyone can view here:
