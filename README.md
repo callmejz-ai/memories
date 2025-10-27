@@ -2,9 +2,9 @@
 
 
 1. Videos Submission
-   Video 1 created by jz, to win based on number of comments: https://www.linkedin.com/posts/callmejz_genai-activity-7384955113104392192-8riW?utm_source=share&utm_medium=member_desktop&rcm=ACoAABF2gn4B2fqfTwhyzISygPZfIM07_u0R28w
-   Video 2 Ben Enmin asked me to add: https://www.linkedin.com/posts/callmejz_long-video-or-selfie-that-you-want-to-build-activity-7388660853337923584-bgJ_?utm_source=share&utm_medium=member_desktop&rcm=ACoAABF2gn4B2fqfTwhyzISygPZfIM07_u0R28w
-   Video 3 I recorded a video of my feedback in a screenshare anyone can view here:
+   - Video 1 created by jz, to win based on number of comments: https://www.linkedin.com/posts/callmejz_genai-activity-7384955113104392192-8riW?utm_source=share&utm_medium=member_desktop&rcm=ACoAABF2gn4B2fqfTwhyzISygPZfIM07_u0R28w
+   - Video 2 Ben Enmin asked me to add: https://www.linkedin.com/posts/callmejz_long-video-or-selfie-that-you-want-to-build-activity-7388660853337923584-bgJ_?utm_source=share&utm_medium=member_desktop&rcm=ACoAABF2gn4B2fqfTwhyzISygPZfIM07_u0R28w
+   - Video 3 I recorded a video of my feedback in a screenshare anyone can view here:
 https://1drv.ms/v/c/3743eb5acc908ae4/EfFNMWiKW0VNh-NDRNpXQIcBsg14zxn6nJ74REPU8QKh_Q?e=A7z9hb
 
   Discord message to Shawn: https://discord.com/channels/@me/1429119709042704425/1429119715737075913
@@ -31,17 +31,7 @@ Chatted with Enmin/Ben at office hours about this format. Just want you to verif
   Future Improvements / Next Steps
   Hi Shawn & Yadi,
 
-Nice meeting Ben at the office hours Saturday. We helped a hackathon team with their problems of identifying employees in video, and insufficient data for detection. 
-
-For the hackathon, can I get more credits to finish my video editing speed run?
-- I recorded some feedback below about how my workflow can not be completed. 
-- Lemme know if you have questions or if you want me to post imy in Discord or LinkedIn, as I build in public. 
-
-Love that your perception model is different from transformer models. 
-jz
-Video AI coder, creator, coach. Marketing director at Stanford Entrepreneurs.
-
-Feedback on Memories.ai video editing:
+Nice meeting Ben at the office hours Saturday. We helped a hackathon team with their problems of identifying employees in video, and insufficient data for detection. Feedback on Memories.ai video editing:
 I recorded a video of my feedback in a screenshare anyone can view here:
 https://1drv.ms/v/c/3743eb5acc908ae4/EfFNMWiKW0VNh-NDRNpXQIcBsg14zxn6nJ74REPU8QKh_Q?e=A7z9hb
 
